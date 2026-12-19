@@ -1,0 +1,17 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "warnerandwoods-contact",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": true,
+  "vars": {
+    "ALLOWED_ORIGINS": "https://warnerandwoods.com,https://www.warnerandwoods.com,http://localhost:3000,http://127.0.0.1:3000"
+  },
+  "secrets": {
+    "required": [
+      "TURNSTILE_SECRET_KEY",
+      "RESEND_API_KEY",
+      "CONTACT_FROM_EMAIL"
+    ]
+  }
+}

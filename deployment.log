@@ -1,0 +1,803 @@
+[2026-12-16 13:48:05] === Warner & Woods Website Deployment ===
+[2026-12-16 13:48:05] === Starting automated deployment process ===
+[2026-12-16 13:48:05] Setting working directory to current directory
+[2026-12-16 13:48:05] Executing build command: npm run build
+[2026-12-16 13:48:05] ERROR: Build command execution failed: The term 'npm' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+[2026-12-16 13:48:05] Deployment failed
+[2026-12-16 13:51:34] === Warner & Woods Website Deployment ===
+[2026-12-16 13:51:34] === Starting automated deployment process ===
+[2026-12-16 13:51:34] Setting working directory to current directory
+[2026-12-16 13:51:34] Executing build command: npm run build
+[2026-12-16 13:51:43] Build completed successfully
+[2026-12-16 13:51:43] Build output validation passed
+[2026-12-16 13:51:43] Verifying WinSCP session 'Porkbun' and remote destination
+[2026-12-16 13:51:43] Connecting to FTP server using saved session 'Porkbun'
+[2026-12-16 13:51:44] FTP connection verification output: In scripting you should not rely on saved sites, use this command instead:
+open ftp://warnerandwoods.com:***@pixie-ss1-ftp.porkbun.com/ -rawsettings Utf=1 ProxyPort=0
+Connecting to pixie-ss1-ftp.porkbun.com ...
+Connected
+Starting the session...
+Session started.
+Active session: [1] Porkbun
+Unknown command 'gethostname'.
+
+[2026-12-16 13:51:44] ERROR: Remote directory verification failed. Expected root directory '/'
+[2026-12-16 13:51:44] ERROR: WinSCP session verification failed
+[2026-12-16 13:51:44] Deployment completed successfully
+[2026-12-16 15:30:29] === Warner & Woods Website Deployment ===
+[2026-12-16 15:30:29] === Starting automated deployment process ===
+[2026-12-16 15:30:29] Setting working directory to current directory
+[2026-12-16 15:30:29] Executing build command: npm run build
+[2026-12-16 15:30:33] Build completed successfully
+[2026-12-16 15:30:33] Build output validation passed
+[2026-12-16 15:30:33] Verifying WinSCP session 'Porkbun' and remote destination
+[2026-12-16 15:30:33] Connecting to FTP server using saved session 'Porkbun'
+[2026-12-16 15:30:34] ERROR: WinSCP session verification failed
+[2026-12-16 15:30:34] Deployment completed successfully
+[2026-12-16 15:49:11] === Warner & Woods Website Deployment ===
+[2026-12-16 15:49:11] === Starting automated deployment process ===
+[2026-12-16 15:49:11] Setting working directory to current directory
+[2026-12-16 15:49:11] Executing build command: npm run build
+[2026-12-16 15:49:15] Build completed successfully
+[2026-12-16 15:49:15] Build output validation passed
+[2026-12-16 15:49:15] Verifying WinSCP session 'Porkbun' and remote destination
+[2026-12-16 15:49:15] Connecting to FTP server using saved session 'Porkbun'
+[2026-12-16 15:49:17] ERROR: WinSCP session verification failed
+[2026-12-16 15:49:17] Deployment completed successfully
+[2026-12-16 15:51:41] === Warner & Woods Website Deployment ===
+[2026-12-16 15:51:41] === Starting automated deployment process ===
+[2026-12-16 15:51:41] Setting working directory to current directory
+[2026-12-16 15:51:41] Executing build command: npm run build
+[2026-12-16 15:51:45] Build completed successfully
+[2026-12-16 15:51:45] Build output validation passed
+[2026-12-16 15:51:45] Verifying WinSCP session 'Porkbun' and remote destination
+[2026-12-16 15:51:45] Connecting to FTP server using saved session 'Porkbun'
+[2026-12-16 15:51:46] ERROR: WinSCP session verification failed
+[2026-12-16 15:51:46] Deployment failed
+[2026-12-16 15:55:07] === Warner & Woods Website Deployment ===
+[2026-12-16 15:55:07] === Starting automated deployment process ===
+[2026-12-16 15:55:07] Setting working directory to current directory
+[2026-12-16 15:55:07] Executing build command: npm run build
+[2026-12-16 15:55:11] Build completed successfully
+[2026-12-16 15:55:11] Build output validation passed
+[2026-12-16 15:55:11] Verifying WinSCP session 'Porkbun' and remote destination
+[2026-12-16 15:55:11] Connecting to FTP server using saved session 'Porkbun'
+[2026-12-16 15:55:14] FTP connection verification output: In scripting you should not rely on saved sites, use this command instead:
+open ftp://warnerandwoods.com:***@pixie-ss1-ftp.porkbun.com/ -rawsettings Utf=1 ProxyPort=0
+Connecting to pixie-ss1-ftp.porkbun.com ...
+Connected
+Starting the session...
+Session started.
+Active session: [1] Porkbun
+/
+D---------   0                           0              ..
+Drwxr-xr-x   0 8159     8160            24 Dec  4 21:38 404
+-rw-r--r--   0 8159     8160         11859 Dec 14 18:36 404.html
+-rw-r--r--   0 8159     8160         18224 Dec 14 18:36 __next.__PAGE__.txt
+-rw-r--r--   0 8159     8160         18761 Dec 14 18:36 __next._full.txt
+-rw-r--r--   0 8159     8160           164 Dec 14 18:36 __next._tree.txt
+Drwxr-xr-x   0 8159     8160           165 Dec 14 18:36 _next
+Drwxr-xr-x   0 8159     8160           114 Dec  4 21:38 _not-found
+-rw-r--r--   0 8159     8160            19 Dec 14 18:36 _redirects
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:38 about
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:39 books
+Drwxr-xr-x   0 8159     8160           172 Dec  4 21:39 characters
+Drwxr-xr-x   0 8159     8160           111 Dec  4 21:39 contact
+-rw-r--r--   0 8159     8160           391 Dec  4 21:38 file.svg
+-rw-r--r--   0 8159     8160          1035 Dec  4 21:38 globe.svg
+Drwxr-xr-x   0 8159     8160            56 Dec  4 21:39 images
+-rw-r--r--   0 8159     8160         35175 Dec 14 18:36 index.html
+-rw-r--r--   0 8159     8160         18761 Dec 15 11:15 index.txt
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:41 media
+Drwxr-xr-x   0 8159     8160           108 Dec  4 21:41 news
+-rw-r--r--   0 8159     8160          1375 Dec  4 21:38 next.svg
+-rw-r--r--   0 8159     8160            72 Dec 15 11:15 robots.txt
+-rw-r--r--   0 8159     8160           687 Dec 15 11:15 sitemap.xml
+Drwxr-xr-x   0 8159     8160           112 Dec  4 21:41 universe
+-rw-r--r--   0 8159     8160           128 Dec  4 21:38 vercel.svg
+-rw-r--r--   0 8159     8160           385 Dec  4 21:38 window.svg
+
+[2026-12-16 15:55:14] ERROR: Remote directory verification failed. Expected root directory '/'
+[2026-12-16 15:55:14] ERROR: WinSCP session verification failed
+[2026-12-16 15:55:14] Deployment failed
+[2026-12-16 15:56:14] === Warner & Woods Website Deployment ===
+[2026-12-16 15:56:14] === Starting automated deployment process ===
+[2026-12-16 15:56:14] Setting working directory to current directory
+[2026-12-16 15:56:14] Executing build command: npm run build
+[2026-12-16 15:56:18] Build completed successfully
+[2026-12-16 15:56:18] Build output validation passed
+[2026-12-16 15:56:18] Verifying WinSCP session 'Porkbun' and remote destination
+[2026-12-16 15:56:18] Connecting to FTP server using saved session 'Porkbun'
+[2026-12-16 15:56:20] FTP connection verification output: In scripting you should not rely on saved sites, use this command instead:
+open ftp://warnerandwoods.com:***@pixie-ss1-ftp.porkbun.com/ -rawsettings Utf=1 ProxyPort=0
+Connecting to pixie-ss1-ftp.porkbun.com ...
+Connected
+Starting the session...
+Session started.
+Active session: [1] Porkbun
+/
+D---------   0                           0              ..
+Drwxr-xr-x   0 8159     8160            24 Dec  4 21:38 404
+-rw-r--r--   0 8159     8160         11859 Dec 14 18:36 404.html
+-rw-r--r--   0 8159     8160         18224 Dec 14 18:36 __next.__PAGE__.txt
+-rw-r--r--   0 8159     8160         18761 Dec 14 18:36 __next._full.txt
+-rw-r--r--   0 8159     8160           164 Dec 14 18:36 __next._tree.txt
+Drwxr-xr-x   0 8159     8160           165 Dec 14 18:36 _next
+Drwxr-xr-x   0 8159     8160           114 Dec  4 21:38 _not-found
+-rw-r--r--   0 8159     8160            19 Dec 14 18:36 _redirects
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:38 about
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:39 books
+Drwxr-xr-x   0 8159     8160           172 Dec  4 21:39 characters
+Drwxr-xr-x   0 8159     8160           111 Dec  4 21:39 contact
+-rw-r--r--   0 8159     8160           391 Dec  4 21:38 file.svg
+-rw-r--r--   0 8159     8160          1035 Dec  4 21:38 globe.svg
+Drwxr-xr-x   0 8159     8160            56 Dec  4 21:39 images
+-rw-r--r--   0 8159     8160         35175 Dec 14 18:36 index.html
+-rw-r--r--   0 8159     8160         18761 Dec 15 11:15 index.txt
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:41 media
+Drwxr-xr-x   0 8159     8160           108 Dec  4 21:41 news
+-rw-r--r--   0 8159     8160          1375 Dec  4 21:38 next.svg
+-rw-r--r--   0 8159     8160            72 Dec 15 11:15 robots.txt
+-rw-r--r--   0 8159     8160           687 Dec 15 11:15 sitemap.xml
+Drwxr-xr-x   0 8159     8160           112 Dec  4 21:41 universe
+-rw-r--r--   0 8159     8160           128 Dec  4 21:38 vercel.svg
+-rw-r--r--   0 8159     8160           385 Dec  4 21:38 window.svg
+
+[2026-12-16 15:56:20] Saved session 'Porkbun' verified successfully with correct destination
+[2026-12-16 15:56:20] Performing dry-run preview
+[2026-12-16 15:56:20] Executing dry-run preview command with -preview flag
+[2026-12-16 15:56:21] Dry-run preview output: In scripting you should not rely on saved sites, use this command instead:
+open ftp://warnerandwoods.com:***@pixie-ss1-ftp.porkbun.com/ -rawsettings Utf=1 ProxyPort=0
+Connecting to pixie-ss1-ftp.porkbun.com ...
+Connected
+Starting the session...
+Session started.
+Active session: [1] Porkbun
+Comparing...
+Local 'out' => Remote '/'
+Error listing directory 'out\*.*'.
+Error retrieving file list for "out\*.*".
+
+System Error.  Code: 3.
+
+The system cannot find the path specified
+(A)bort, (R)etry, (S)kip: Abort
+Error listing directory 'out\*.*'.
+Error retrieving file list for "out\*.*".
+
+System Error.  Code: 3.
+
+The system cannot find the path specified
+
+[2026-12-16 15:56:21] ERROR: Dry-run preview failed with exit code: 1
+[2026-12-16 15:56:21] ERROR: Dry-run preview failed
+[2026-12-16 15:56:21] Deployment failed
+[2026-12-16 15:58:38] === Warner & Woods Website Deployment ===
+[2026-12-16 15:58:38] === Starting automated deployment process ===
+[2026-12-16 15:58:38] Setting working directory to current directory
+[2026-12-16 15:58:38] Executing build command: npm run build
+[2026-12-16 15:58:41] Build completed successfully
+[2026-12-16 15:58:41] Build output validation passed
+[2026-12-16 15:58:41] Verifying WinSCP session 'Porkbun' and remote destination
+[2026-12-16 15:58:41] Connecting to FTP server using saved session 'Porkbun'
+[2026-12-16 15:58:44] FTP connection verification output: In scripting you should not rely on saved sites, use this command instead:
+open ftp://warnerandwoods.com:***@pixie-ss1-ftp.porkbun.com/ -rawsettings Utf=1 ProxyPort=0
+Connecting to pixie-ss1-ftp.porkbun.com ...
+Connected
+Starting the session...
+Session started.
+Active session: [1] Porkbun
+/
+D---------   0                           0              ..
+Drwxr-xr-x   0 8159     8160            24 Dec  4 21:38 404
+-rw-r--r--   0 8159     8160         11859 Dec 14 18:36 404.html
+-rw-r--r--   0 8159     8160         18224 Dec 14 18:36 __next.__PAGE__.txt
+-rw-r--r--   0 8159     8160         18761 Dec 14 18:36 __next._full.txt
+-rw-r--r--   0 8159     8160           164 Dec 14 18:36 __next._tree.txt
+Drwxr-xr-x   0 8159     8160           165 Dec 14 18:36 _next
+Drwxr-xr-x   0 8159     8160           114 Dec  4 21:38 _not-found
+-rw-r--r--   0 8159     8160            19 Dec 14 18:36 _redirects
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:38 about
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:39 books
+Drwxr-xr-x   0 8159     8160           172 Dec  4 21:39 characters
+Drwxr-xr-x   0 8159     8160           111 Dec  4 21:39 contact
+-rw-r--r--   0 8159     8160           391 Dec  4 21:38 file.svg
+-rw-r--r--   0 8159     8160          1035 Dec  4 21:38 globe.svg
+Drwxr-xr-x   0 8159     8160            56 Dec  4 21:39 images
+-rw-r--r--   0 8159     8160         35175 Dec 14 18:36 index.html
+-rw-r--r--   0 8159     8160         18761 Dec 15 11:15 index.txt
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:41 media
+Drwxr-xr-x   0 8159     8160           108 Dec  4 21:41 news
+-rw-r--r--   0 8159     8160          1375 Dec  4 21:38 next.svg
+-rw-r--r--   0 8159     8160            72 Dec 15 11:15 robots.txt
+-rw-r--r--   0 8159     8160           687 Dec 15 11:15 sitemap.xml
+Drwxr-xr-x   0 8159     8160           112 Dec  4 21:41 universe
+-rw-r--r--   0 8159     8160           128 Dec  4 21:38 vercel.svg
+-rw-r--r--   0 8159     8160           385 Dec  4 21:38 window.svg
+
+[2026-12-16 15:58:44] Saved session 'Porkbun' verified successfully with correct destination
+[2026-12-16 15:58:44] Performing dry-run preview
+[2026-12-16 15:58:44] Executing dry-run preview command with -preview flag
+[2026-12-16 15:59:10] Dry-run preview output: In scripting you should not rely on saved sites, use this command instead:
+open ftp://warnerandwoods.com:***@pixie-ss1-ftp.porkbun.com/ -rawsettings Utf=1 ProxyPort=0
+Connecting to pixie-ss1-ftp.porkbun.com ...
+Connected
+Starting the session...
+Session started.
+Active session: [1] Porkbun
+Comparing...
+Local 'H:\Development\warnerandwoods\out\universe\__next.universe' => Remote '/universe/__next.universe'
+Differences found:
+Local file .\__next.__PAGE__.txt [18224, Dec 16 15:58:41 2026] newer than remote file .__next.__PAGE__.txt [18224, Dec 14 18:36]
+Local file .\__next._full.txt [18761, Dec 16 15:58:41 2026] newer than remote file .__next._full.txt [18761, Dec 14 18:36]
+Local file .\__next._tree.txt [164, Dec 16 15:58:41 2026] newer than remote file .__next._tree.txt [164, Dec 14 18:36]
+Local file .\_redirects [19, Dec 14 17:43:40 2026] newer than remote file ._redirects [19, Dec 14 18:36]
+Local file .\404.html [12031, Dec 16 15:58:41 2026] newer than remote file .404.html [11859, Dec 14 18:36]
+Local file .\file.svg [391, Nov 20 15:47:55 2026] newer than remote file .file.svg [391, Dec  4 21:38]
+Local file .\globe.svg [1035, Nov 20 15:47:55 2026] newer than remote file .globe.svg [1035, Dec  4 21:38]
+Local file .\index.html [35562, Dec 16 15:58:41 2026] newer than remote file .index.html [35175, Dec 14 18:36]
+Local file .\index.txt [18761, Dec 16 15:58:41 2026] newer than remote file .index.txt [18761, Dec 15 11:15]
+Local file .\next.svg [1375, Nov 20 15:47:55 2026] newer than remote file .next.svg [1375, Dec  4 21:38]
+Local file .\robots.txt [72, Dec 16 15:58:41 2026] newer than remote file .robots.txt [72, Dec 15 11:15]
+Local file .\sitemap.xml [687, Dec 16 15:58:41 2026] newer than remote file .sitemap.xml [687, Dec 15 11:15]
+Local file .\vercel.svg [128, Nov 20 15:47:55 2026] newer than remote file .vercel.svg [128, Dec  4 21:38]
+Local file .\window.svg [385, Nov 20 15:47:55 2026] newer than remote file .window.svg [385, Dec  4 21:38]
+Orphan remote file ._next/0mWQHczei2Idgp4pC_Wfl/
+Orphan remote file ._next/5hg5VHZTFTc-KdKh8J_r1/
+Orphan remote file ._next/blT7OhJsnpQoB133hinMG/
+Orphan remote file ._next/jQsXfGmFkWhOfuWZbcAnU/
+New local file .\_next\mBfZsf-d1sdY_THdaT0oj\
+Orphan remote file ._next/rkFJvvobBMQiyFxNFeMGh/
+Orphan remote file ._next/static/0mWQHczei2Idgp4pC_Wfl/
+Orphan remote file ._next/static/5hg5VHZTFTc-KdKh8J_r1/
+Orphan remote file ._next/static/blT7OhJsnpQoB133hinMG/
+Orphan remote file ._next/static/jQsXfGmFkWhOfuWZbcAnU/
+New local file .\_next\static\mBfZsf-d1sdY_THdaT0oj\
+Orphan remote file ._next/static/rkFJvvobBMQiyFxNFeMGh/
+Local file .\_next\static\chunks\08mika-44sn50.js [21742, Dec 16 15:58:39 2026] newer than remote file ._next/static/chunks/08mika-44sn50.js [21742, Dec 14 18:36]
+Local file .\_next\static\chunks\0cz1d0mv5g_q7.js [112594, Dec 16 15:58:39 2026] newer than remote file ._next/static/chunks/0cz1d0mv5g_q7.js [112594, Dec 14 18:36]
+Local file .\_next\static\chunks\0li7vzj18bfpo.js [34200, Dec 16 15:58:39 2026] newer than remote file ._next/static/chunks/0li7vzj18bfpo.js [34200, Dec 14 18:36]
+Local file .\_next\static\chunks\0uk63h0tuavo5.js [6559, Dec 16 15:58:39 2026] newer than remote file ._next/static/chunks/0uk63h0tuavo5.js [6559, Dec 14 18:36]
+Orphan remote file ._next/static/chunks/2o-vineoupzai.css [37057, Dec  6 20:53]
+Local file .\_next\static\chunks\2tlvxmqpgm4rf.js [9743, Dec 16 15:58:39 2026] newer than remote file ._next/static/chunks/2tlvxmqpgm4rf.js [9743, Dec 14 18:36]
+Local file .\_next\static\chunks\2u35i-qmgyqu2.js [14960, Dec 16 15:58:39 2026] newer than remote file ._next/static/chunks/2u35i-qmgyqu2.js [14960, Dec 14 18:36]
+Local file .\_next\static\chunks\2w-xw4i0031o3.css [37183, Dec 16 15:58:39 2026] newer than remote file ._next/static/chunks/2w-xw4i0031o3.css [37183, Dec 14 18:36]
+Local file .\_next\static\chunks\3hcg696yt7n09.js [164900, Dec 16 15:58:39 2026] newer than remote file ._next/static/chunks/3hcg696yt7n09.js [164900, Dec 14 18:36]
+Local file .\_next\static\chunks\3lbm-r_1xmrrq.js [228093, Dec 16 15:58:39 2026] newer than remote file ._next/static/chunks/3lbm-r_1xmrrq.js [228093, Dec 14 18:36]
+Local file .\_next\static\chunks\3qfy96eoyh-ek.js [13994, Dec 16 15:58:39 2026] newer than remote file ._next/static/chunks/3qfy96eoyh-ek.js [13994, Dec 14 18:36]
+Local file .\_next\static\chunks\turbopack-2u1d16houkiyo.js [9974, Dec 16 15:58:39 2026] newer than remote file ._next/static/chunks/turbopack-2u1d16houkiyo.js [9974, Dec 14 18:36]
+Local file .\_next\static\media\Ancile.30d3ch4_99ghd.png [1563913, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Ancile.30d3ch4_99ghd.png [1563913, Dec 14 18:37]
+Local file .\_next\static\media\Debra_Harbinger_Web.2395d8rlw184h.webp [56138, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Debra_Harbinger_Web.2395d8rlw184h.webp [56138, Dec 14 18:36]
+Orphan remote file ._next/static/media/Debra_Harbinger_Web.2bomm3tpsu8am.png [1289027, Dec  4 21:38]
+Local file .\_next\static\media\Debra_Sojourner_Web.2geygffgyiyef.webp [60656, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Debra_Sojourner_Web.2geygffgyiyef.webp [60656, Dec 14 18:36]
+Orphan remote file ._next/static/media/Debra_Sojourner_Web.2itupzg9ym_5r.png [6171523, Dec  4 21:38]
+Local file .\_next\static\media\Dejarius_Sojourner_Web.2vak080-q02h7.webp [113134, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Dejarius_Sojourner_Web.2vak080-q02h7.webp [113134, Dec 14 18:37]
+Orphan remote file ._next/static/media/Dejarius_Sojourner_Web.3s-36rqdzz74b.png [7229540, Dec  4 21:38]
+Orphan remote file ._next/static/media/Elaina_Harbinger_Web.150qqajw-h_gj.png [5704126, Dec  4 21:38]
+Local file .\_next\static\media\Elaina_Harbinger_Web.2ynu0rx222qci.webp [64982, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Elaina_Harbinger_Web.2ynu0rx222qci.webp [64982, Dec 14 18:37]
+Orphan remote file ._next/static/media/Gustav_Harbinger_Web.06ha1rzgsl7g-.png [5314148, Dec  4 21:38]
+Local file .\_next\static\media\Gustav_Harbinger_Web.1k3v4uigxqx37.webp [51282, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Gustav_Harbinger_Web.1k3v4uigxqx37.webp [51282, Dec 14 18:37]
+Orphan remote file ._next/static/media/Gustav_Sojourner_Web.0g22yvb6tbckw.png [1770333, Dec  4 21:38]
+Local file .\_next\static\media\Gustav_Sojourner_Web.2ybh-xhgccdo8.webp [140876, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Gustav_Sojourner_Web.2ybh-xhgccdo8.webp [140876, Dec 14 18:37]
+Local file .\_next\static\media\harbinger-cover.0e83rjz2e_jny.jpg [442765, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/harbinger-cover.0e83rjz2e_jny.jpg [442765, Dec 14 18:37]
+Local file .\_next\static\media\Khazakhstan_Harbinger_Web.1e0o5xqtoyha4.webp [14472, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Khazakhstan_Harbinger_Web.1e0o5xqtoyha4.webp [14472, Dec 14 18:37]
+Orphan remote file ._next/static/media/Koda_Harbinger_Web.1inh_8tiesgwb.png [6435195, Dec  4 21:38]
+Local file .\_next\static\media\Koda_Harbinger_Web.3xd67w0ea7xtn.webp [96254, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Koda_Harbinger_Web.3xd67w0ea7xtn.webp [96254, Dec 14 18:37]
+Local file .\_next\static\media\Koda_Sojourner_Web.0fbx2z41a1r32.webp [106038, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Koda_Sojourner_Web.0fbx2z41a1r32.webp [106038, Dec 14 18:37]
+Orphan remote file ._next/static/media/Koda_Sojourner_Web.139v464ajahhi.png [6495680, Dec  4 21:38]
+Orphan remote file ._next/static/media/Lara_Harbinger_Web.1bq8wifyellgt.png [7591388, Dec  4 21:38]
+Local file .\_next\static\media\Lara_Harbinger_Web.1ql0nbk1x14mo.webp [165384, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Lara_Harbinger_Web.1ql0nbk1x14mo.webp [165384, Dec 14 18:37]
+Orphan remote file ._next/static/media/Mike_Harbinger_Web.04y1ym6c581w8.png [6353946, Dec  4 21:38]
+Local file .\_next\static\media\Mike_Harbinger_Web.2q85si35_zfsv.webp [94652, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Mike_Harbinger_Web.2q85si35_zfsv.webp [94652, Dec 14 18:37]
+Orphan remote file ._next/static/media/Mike_Sojourner_Web.1er-u5-z-88s6.png [6825787, Dec  4 21:38]
+Local file .\_next\static\media\Mike_Sojourner_Web.3ab_ermg-k21p.webp [121462, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Mike_Sojourner_Web.3ab_ermg-k21p.webp [121462, Dec 14 18:37]
+Local file .\_next\static\media\Nova_Sojourner_Web.42o6km7154sn-.webp [62822, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Nova_Sojourner_Web.42o6km7154sn-.webp [62822, Dec 14 18:37]
+Local file .\_next\static\media\Odion_Harbinger_Web.38ieqb0y4leo_.webp [51026, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Odion_Harbinger_Web.38ieqb0y4leo_.webp [51026, Dec 14 18:37]
+Orphan remote file ._next/static/media/Odion_Harbinger_Web.3ey1o79ac6bi9.png [6891032, Dec  4 21:38]
+Local file .\_next\static\media\Ravi_Sojourner_Web.0u83v2w8j9xsj.webp [67110, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Ravi_Sojourner_Web.0u83v2w8j9xsj.webp [67110, Dec 14 18:37]
+Orphan remote file ._next/static/media/Ravi_Sojourner_Web.2p5_5qqc9g0vw.png [6748115, Dec  4 21:38]
+Local file .\_next\static\media\Robert_Harbinger_Web.0wkula00awzj0.webp [83872, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/Robert_Harbinger_Web.0wkula00awzj0.webp [83872, Dec 14 18:37]
+Orphan remote file ._next/static/media/Robert_Harbinger_Web.3lt-uuetymv-h.png [6271802, Dec  4 21:38]
+Local file .\_next\static\media\sojourner-cover.39pa9gr4yw92p.jpg [424569, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/sojourner-cover.39pa9gr4yw92p.jpg [424569, Dec 14 18:37]
+Local file .\_next\static\media\TheHub_Sojourner_Web.0kq8xxomvvnar.webp [83686, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/TheHub_Sojourner_Web.0kq8xxomvvnar.webp [83686, Dec 14 18:37]
+Orphan remote file ._next/static/media/TheHub_Sojourner_Web.0n68jiy-awdvs.png [1470118, Dec  4 21:38]
+Local file .\_next\static\media\TymeCorpHQ_Harbinger_Web.0h9qbwdd05wv1.webp [156692, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/TymeCorpHQ_Harbinger_Web.0h9qbwdd05wv1.webp [156692, Dec 14 18:37]
+Orphan remote file ._next/static/media/TymeCorpHQ_Harbinger_Web.0y_plr0n8klse.png [6670030, Dec  4 21:38]
+Local file .\_next\static\media\TymeCorpHQ_Sojourner_Web.15lm874du_a-y.webp [145970, Dec 16 15:58:39 2026] newer than remote file ._next/static/media/TymeCorpHQ_Sojourner_Web.15lm874du_a-y.webp [145970, Dec 14 18:37]
+Orphan remote file ._next/static/media/TymeCorpHQ_Sojourner_Web.3glvxt4lc8vpw.png [5315581, Dec  4 21:38]
+Local file .\_not-found\__next._full.txt [7028, Dec 16 15:58:41 2026] newer than remote file ._not-found/__next._full.txt [7028, Dec 14 18:37]
+Local file .\_not-found\__next._tree.txt [218, Dec 16 15:58:41 2026] newer than remote file ._not-found/__next._tree.txt [218, Dec 14 18:37]
+Local file .\_not-found\index.html [12031, Dec 16 15:58:41 2026] newer than remote file ._not-found/index.html [11859, Dec 14 18:37]
+Local file .\_not-found\index.txt [7028, Dec 16 15:58:41 2026] newer than remote file ._not-found/index.txt [7028, Dec 14 18:37]
+Local file .\_not-found\__next._not-found\__PAGE__.txt [6279, Dec 16 15:58:41 2026] newer than remote file ._not-found/__next._not-found/__PAGE__.txt [6279, Dec 14 18:37]
+Local file .\404\index.html [12031, Dec 16 15:58:41 2026] newer than remote file .404/index.html [11859, Dec 14 18:36]
+Local file .\about\__next._full.txt [8807, Dec 16 15:58:41 2026] newer than remote file .about/__next._full.txt [8807, Dec 14 18:37]
+Local file .\about\__next._tree.txt [212, Dec 16 15:58:41 2026] newer than remote file .about/__next._tree.txt [212, Dec 14 18:37]
+Local file .\about\index.html [15516, Dec 16 15:58:41 2026] newer than remote file .about/index.html [15258, Dec 14 18:37]
+Local file .\about\index.txt [8807, Dec 16 15:58:41 2026] newer than remote file .about/index.txt [8807, Dec 14 18:37]
+Local file .\about\__next.about\__PAGE__.txt [8114, Dec 16 15:58:41 2026] newer than remote file .about/__next.about/__PAGE__.txt [8114, Dec 14 18:37]
+Local file .\books\__next._full.txt [11798, Dec 16 15:58:41 2026] newer than remote file .books/__next._full.txt [11798, Dec 14 18:37]
+Local file .\books\__next._tree.txt [212, Dec 16 15:58:41 2026] newer than remote file .books/__next._tree.txt [212, Dec 14 18:37]
+Local file .\books\index.html [21407, Dec 16 15:58:41 2026] newer than remote file .books/index.html [21020, Dec 14 18:37]
+Local file .\books\index.txt [11798, Dec 16 15:58:41 2026] newer than remote file .books/index.txt [11798, Dec 14 18:37]
+Local file .\books\__next.books\__PAGE__.txt [11064, Dec 16 15:58:41 2026] newer than remote file .books/__next.books/__PAGE__.txt [11064, Dec 14 18:37]
+Local file .\characters\__next._full.txt [14431, Dec 16 15:58:41 2026] newer than remote file .characters/__next._full.txt [14431, Dec 14 18:37]
+Local file .\characters\__next._tree.txt [217, Dec 16 15:58:41 2026] newer than remote file .characters/__next._tree.txt [217, Dec 14 18:37]
+Local file .\characters\index.html [24871, Dec 16 15:58:41 2026] newer than remote file .characters/index.html [24484, Dec 14 18:37]
+Local file .\characters\index.txt [14431, Dec 16 15:58:41 2026] newer than remote file .characters/index.txt [14431, Dec 14 18:37]
+Local file .\characters\__next.characters\__PAGE__.txt [13692, Dec 16 15:58:41 2026] newer than remote file .characters/__next.characters/__PAGE__.txt [13692, Dec 14 18:37]
+Local file .\characters\harbinger-in-the-night\__next._full.txt [30065, Dec 16 15:58:41 2026] newer than remote file .characters/harbinger-in-the-night/__next._full.txt [30065, Dec 14 18:37]
+Local file .\characters\harbinger-in-the-night\__next._tree.txt [282, Dec 16 15:58:41 2026] newer than remote file .characters/harbinger-in-the-night/__next._tree.txt [282, Dec 14 18:37]
+Local file .\characters\harbinger-in-the-night\index.html [53554, Dec 16 15:58:41 2026] newer than remote file .characters/harbinger-in-the-night/index.html [52909, Dec 14 18:37]
+Local file .\characters\harbinger-in-the-night\index.txt [30065, Dec 16 15:58:41 2026] newer than remote file .characters/harbinger-in-the-night/index.txt [30065, Dec 14 18:37]
+Local file .\characters\harbinger-in-the-night\__next.characters\harbinger-in-the-night\__PAGE__.txt [29102, Dec 16 15:58:41 2026] newer than remote file .characters/harbinger-in-the-night/__next.characters/harbinger-in-the-night/__PAGE__.txt [29102, Dec 14 18:37]
+Local file .\characters\sojourner-in-the-sky\__next._full.txt [28330, Dec 16 15:58:41 2026] newer than remote file .characters/sojourner-in-the-sky/__next._full.txt [28330, Dec 14 18:37]
+Local file .\characters\sojourner-in-the-sky\__next._tree.txt [280, Dec 16 15:58:41 2026] newer than remote file .characters/sojourner-in-the-sky/__next._tree.txt [280, Dec 14 18:37]
+Local file .\characters\sojourner-in-the-sky\index.html [50449, Dec 16 15:58:41 2026] newer than remote file .characters/sojourner-in-the-sky/index.html [49847, Dec 14 18:37]
+Local file .\characters\sojourner-in-the-sky\index.txt [28330, Dec 16 15:58:41 2026] newer than remote file .characters/sojourner-in-the-sky/index.txt [28330, Dec 14 18:37]
+Local file .\characters\sojourner-in-the-sky\__next.characters\sojourner-in-the-sky\__PAGE__.txt [27369, Dec 16 15:58:41 2026] newer than remote file .characters/sojourner-in-the-sky/__next.characters/sojourner-in-the-sky/__PAGE__.txt [27369, Dec 14 18:37]
+Local file .\contact\__next._full.txt [7435, Dec 16 15:58:41 2026] newer than remote file .contact/__next._full.txt [7435, Dec 14 18:37]
+Local file .\contact\__next._tree.txt [214, Dec 16 15:58:41 2026] newer than remote file .contact/__next._tree.txt [214, Dec 14 18:37]
+Local file .\contact\index.html [14415, Dec 16 15:58:41 2026] newer than remote file .contact/index.html [14243, Dec 14 18:37]
+Local file .\contact\index.txt [7435, Dec 16 15:58:41 2026] newer than remote file .contact/index.txt [7435, Dec 14 18:37]
+Local file .\contact\__next.contact\__PAGE__.txt [6699, Dec 16 15:58:41 2026] newer than remote file .contact/__next.contact/__PAGE__.txt [6699, Dec 14 18:37]
+Local file .\images\backgrounds\Ancile.png [1563913, Nov 24 16:54:11 2026] newer than remote file .images/backgrounds/Ancile.png [1563913, Dec  4 21:39]
+Local file .\images\backgrounds\Chindi.png [1478171, Nov 17 16:58:17 2026] newer than remote file .images/backgrounds/Chindi.png [1478171, Dec  4 21:39]
+Local file .\images\books\harbinger-cover.jpg [442765, Nov 22 18:56:25 2026] newer than remote file .images/books/harbinger-cover.jpg [442765, Dec  4 21:39]
+Local file .\images\books\sojourner-cover.jpg [424569, Nov 22 19:15:41 2026] newer than remote file .images/books/sojourner-cover.jpg [424569, Dec  4 21:39]
+Local file .\images\characters\Ace_Harbinger_Social.webp [111746, Dec  5 11:32:43 2026] newer than remote file .images/characters/Ace_Harbinger_Social.webp [111746, Dec  5 11:38]
+Local file .\images\characters\Ace_Sojourner_Social.mp4 [3277760, Nov 30 14:51:25 2026] newer than remote file .images/characters/Ace_Sojourner_Social.mp4 [3277760, Dec  4 21:39]
+Local file .\images\characters\Ace_Sojourner_Social.webp [104552, Dec  5 11:32:43 2026] newer than remote file .images/characters/Ace_Sojourner_Social.webp [104552, Dec  5 11:38]
+Local file .\images\characters\Debra_Harbinger_Web.webp [56138, Dec  5 11:32:43 2026] newer than remote file .images/characters/Debra_Harbinger_Web.webp [56138, Dec  5 11:38]
+Orphan remote file .images/characters/Debra_Sojourner_Social.mp4 [3237526, Dec  4 21:39]
+Local file .\images\characters\Debra_Sojourner_Social.webp [134656, Dec  5 11:32:43 2026] newer than remote file .images/characters/Debra_Sojourner_Social.webp [134656, Dec  5 11:38]
+Local file .\images\characters\Debra_Sojourner_Web.webp [60656, Dec  5 11:32:44 2026] newer than remote file .images/characters/Debra_Sojourner_Web.webp [60656, Dec  5 11:38]
+Local file .\images\characters\Dejarius_Sojourner_Web.webp [113134, Dec  5 11:32:44 2026] newer than remote file .images/characters/Dejarius_Sojourner_Web.webp [113134, Dec  5 11:38]
+Local file .\images\characters\Elaina_Harbinger_Social.webp [87654, Dec  5 11:32:44 2026] newer than remote file .images/characters/Elaina_Harbinger_Social.webp [87654, Dec  5 11:38]
+Local file .\images\characters\Elaina_Harbinger_Web.webp [64982, Dec  5 11:32:44 2026] newer than remote file .images/characters/Elaina_Harbinger_Web.webp [64982, Dec  5 11:38]
+Local file .\images\characters\Ghostwalkers_Harbinger_Social.webp [89174, Dec  5 11:32:45 2026] newer than remote file .images/characters/Ghostwalkers_Harbinger_Social.webp [89174, Dec  5 11:38]
+Local file .\images\characters\Gustav_Harbinger_Social.webp [50758, Dec  5 11:32:45 2026] newer than remote file .images/characters/Gustav_Harbinger_Social.webp [50758, Dec  5 11:38]
+Local file .\images\characters\Gustav_Harbinger_Web.webp [51282, Dec  5 11:32:45 2026] newer than remote file .images/characters/Gustav_Harbinger_Web.webp [51282, Dec  5 11:38]
+Local file .\images\characters\Gustav_Sojourner_Social.mp4 [3845310, Nov 29 19:43:17 2026] newer than remote file .images/characters/Gustav_Sojourner_Social.mp4 [3845310, Dec  4 21:39]
+Local file .\images\characters\Gustav_Sojourner_Social.webp [149752, Dec  5 11:32:45 2026] newer than remote file .images/characters/Gustav_Sojourner_Social.webp [149752, Dec  5 11:38]
+Local file .\images\characters\Gustav_Sojourner_Web.mp4 [9181244, Nov 17 17:02:54 2026] newer than remote file .images/characters/Gustav_Sojourner_Web.mp4 [9181244, Dec  4 21:39]
+Local file .\images\characters\Gustav_Sojourner_Web.webp [140876, Dec  5 11:32:45 2026] newer than remote file .images/characters/Gustav_Sojourner_Web.webp [140876, Dec  5 11:38]
+Local file .\images\characters\Jake_Harbinger_Social.webp [140964, Dec  5 11:32:45 2026] newer than remote file .images/characters/Jake_Harbinger_Social.webp [140964, Dec  5 11:38]
+Orphan remote file .images/characters/Jake_Sojourner_Social.mp4 [4445479, Dec  4 21:39]
+Local file .\images\characters\Jake_Sojourner_Social.webp [127796, Dec  5 11:32:45 2026] newer than remote file .images/characters/Jake_Sojourner_Social.webp [127796, Dec  5 11:38]
+Local file .\images\characters\Juan_Harbinger_Social.webp [100634, Dec  5 11:32:46 2026] newer than remote file .images/characters/Juan_Harbinger_Social.webp [100634, Dec  5 11:38]
+Local file .\images\characters\Juan_Sojourner_Social.mp4 [2928261, Nov 29 20:58:59 2026] newer than remote file .images/characters/Juan_Sojourner_Social.mp4 [2928261, Dec  4 21:39]
+Local file .\images\characters\Khazakhstan_Harbinger_Web.webp [14472, Dec  6 20:41:48 2026] newer than remote file .images/characters/Khazakhstan_Harbinger_Web.webp [14472, Dec  6 20:54]
+Local file .\images\characters\Koda_closeup.webp [74916, Dec  5 11:32:46 2026] newer than remote file .images/characters/Koda_closeup.webp [74916, Dec  5 11:38]
+Local file .\images\characters\Koda_Harbinger_Social.webp [139602, Dec  5 11:32:46 2026] newer than remote file .images/characters/Koda_Harbinger_Social.webp [139602, Dec  5 11:38]
+Local file .\images\characters\Koda_Harbinger_Web.webp [96254, Dec  5 11:32:46 2026] newer than remote file .images/characters/Koda_Harbinger_Web.webp [96254, Dec  5 11:38]
+Local file .\images\characters\Koda_Sojourner_Social.webp [135626, Dec  5 11:32:46 2026] newer than remote file .images/characters/Koda_Sojourner_Social.webp [135626, Dec  5 11:38]
+Local file .\images\characters\Koda_Sojourner_Social_1.mp4 [3418264, Nov 29 20:16:31 2026] newer than remote file .images/characters/Koda_Sojourner_Social_1.mp4 [3418264, Dec  4 21:40]
+Local file .\images\characters\Koda_Sojourner_Social_2.mp4 [4128564, Nov 29 15:07:38 2026] newer than remote file .images/characters/Koda_Sojourner_Social_2.mp4 [4128564, Dec  4 21:40]
+Local file .\images\characters\Koda_Sojourner_Web.webp [106038, Dec  5 11:32:46 2026] newer than remote file .images/characters/Koda_Sojourner_Web.webp [106038, Dec  5 11:38]
+Local file .\images\characters\Lara_Harbinger_Web.webp [165384, Dec  5 11:32:47 2026] newer than remote file .images/characters/Lara_Harbinger_Web.webp [165384, Dec  5 11:38]
+Local file .\images\characters\Mack_Harbinger_Social.webp [126582, Dec  5 11:32:47 2026] newer than remote file .images/characters/Mack_Harbinger_Social.webp [126582, Dec  5 11:38]
+Orphan remote file .images/characters/Mack_Sojourner_Social.mp4 [3425007, Dec  4 21:40]
+Orphan remote file .images/characters/Mike_Harbinger_Social.mp4 [2696548, Dec  4 21:40]
+Local file .\images\characters\Mike_Harbinger_Social.webp [136706, Dec  5 11:32:47 2026] newer than remote file .images/characters/Mike_Harbinger_Social.webp [136706, Dec  5 11:38]
+Local file .\images\characters\Mike_Harbinger_Social_1.webp [131426, Dec  5 11:32:47 2026] newer than remote file .images/characters/Mike_Harbinger_Social_1.webp [131426, Dec  5 11:38]
+Local file .\images\characters\Mike_Harbinger_Social_2.webp [139320, Dec  5 11:32:48 2026] newer than remote file .images/characters/Mike_Harbinger_Social_2.webp [139320, Dec  5 11:38]
+Local file .\images\characters\Mike_Harbinger_Web.webp [94652, Dec  5 11:32:48 2026] newer than remote file .images/characters/Mike_Harbinger_Web.webp [94652, Dec  5 11:38]
+Local file .\images\characters\Mike_Sojourner_Social.webp [151422, Dec  5 11:32:48 2026] newer than remote file .images/characters/Mike_Sojourner_Social.webp [151422, Dec  5 11:38]
+Local file .\images\characters\Mike_Sojourner_Web.webp [121462, Dec  5 11:32:48 2026] newer than remote file .images/characters/Mike_Sojourner_Web.webp [121462, Dec  5 11:38]
+Local file .\images\characters\Nova.mp4 [2936771, Nov 19  9:02:43 2026] newer than remote file .images/characters/Nova.mp4 [2936771, Dec  4 21:40]
+Local file .\images\characters\Nova.webp [95908, Dec  5 11:32:48 2026] newer than remote file .images/characters/Nova.webp [95908, Dec  5 11:38]
+Orphan remote file .images/characters/Nova_Sojourner_Social.mp4 [4011054, Dec  4 21:40]
+Local file .\images\characters\Nova_Sojourner_Web.webp [62822, Dec  5 11:32:49 2026] newer than remote file .images/characters/Nova_Sojourner_Web.webp [62822, Dec  5 11:38]
+Local file .\images\characters\Odion_Harbinger_Social.webp [79682, Dec  5 11:32:49 2026] newer than remote file .images/characters/Odion_Harbinger_Social.webp [79682, Dec  5 11:38]
+Local file .\images\characters\Odion_Harbinger_Web.webp [51026, Dec  5 11:32:49 2026] newer than remote file .images/characters/Odion_Harbinger_Web.webp [51026, Dec  5 11:38]
+Local file .\images\characters\Ravi_Sojourner_Web.webp [67110, Dec  5 11:32:49 2026] newer than remote file .images/characters/Ravi_Sojourner_Web.webp [67110, Dec  5 11:38]
+Local file .\images\characters\Robert_Harbinger_Web.webp [83872, Dec  5 11:32:50 2026] newer than remote file .images/characters/Robert_Harbinger_Web.webp [83872, Dec  5 11:38]
+Orphan remote file .images/characters/Sojourner Sizzle WEB.mp4 [119421380, Dec  4 21:41]
+Local file .\images\characters\Sojourner Sizzle.mp4 [120080421, Nov 30 14:54:26 2026] newer than remote file .images/characters/Sojourner Sizzle.mp4 [120080421, Dec  4 21:41]
+Local file .\images\characters\Ted_Harbinger_Social.webp [116112, Dec  5 11:32:50 2026] newer than remote file .images/characters/Ted_Harbinger_Social.webp [116112, Dec  5 11:38]
+Local file .\images\characters\Ted_Harbinger_Web.webp [118534, Dec  5 11:32:50 2026] newer than remote file .images/characters/Ted_Harbinger_Web.webp [118534, Dec  5 11:38]
+Orphan remote file .images/characters/Ted_Sojourner_Social.mp4 [3708993, Dec  4 21:41]
+Local file .\images\characters\TheHub_Sojourner_Web.webp [83686, Dec  5 11:32:50 2026] newer than remote file .images/characters/TheHub_Sojourner_Web.webp [83686, Dec  5 11:38]
+Local file .\images\characters\TymeCorp_Commercial.mp4 [119333502, Dec  7 14:41:33 2026] newer than remote file .images/characters/TymeCorp_Commercial.mp4 [119333502, Dec  7 15:35]
+Local file .\images\characters\TymeCorpHQ_Harbinger_Web.webp [156692, Dec  5 11:32:50 2026] newer than remote file .images/characters/TymeCorpHQ_Harbinger_Web.webp [156692, Dec  5 11:38]
+Local file .\images\characters\TymeCorpHQ_Sojourner_Web.webp [145970, Dec  5 11:32:51 2026] newer than remote file .images/characters/TymeCorpHQ_Sojourner_Web.webp [145970, Dec  5 11:38]
+Local file .\images\characters\Original\Ace_Harbinger_Social.png [6822495, Dec  4  9:33:42 2026] newer than remote file .images/characters/Original/Ace_Harbinger_Social.png [6822495, Dec  6 19:57]
+Local file .\images\characters\Original\Ace_Sojourner_Social.png [1675944, Dec  4  9:08:29 2026] newer than remote file .images/characters/Original/Ace_Sojourner_Social.png [1675944, Dec  6 19:57]
+Local file .\images\characters\Original\Debra_Harbinger_Web.png [1289027, Dec  4 11:38:44 2026] newer than remote file .images/characters/Original/Debra_Harbinger_Web.png [1289027, Dec  6 19:57]
+Local file .\images\characters\Original\Debra_Sojourner_Social.mp4 [3237526, Nov 28 12:07:38 2026] newer than remote file .images/characters/Original/Debra_Sojourner_Social.mp4 [3237526, Dec  6 19:57]
+Local file .\images\characters\Original\Debra_Sojourner_Social.png [1687565, Dec  4  9:18:12 2026] newer than remote file .images/characters/Original/Debra_Sojourner_Social.png [1687565, Dec  6 19:57]
+Local file .\images\characters\Original\Debra_Sojourner_Web.png [6171523, Dec  4 18:38:35 2026] newer than remote file .images/characters/Original/Debra_Sojourner_Web.png [6171523, Dec  6 19:57]
+Local file .\images\characters\Original\Dejarius_Sojourner_Web.png [7229540, Dec  4 15:06:59 2026] newer than remote file .images/characters/Original/Dejarius_Sojourner_Web.png [7229540, Dec  6 19:57]
+Local file .\images\characters\Original\Elaina_Harbinger_Social.png [5808920, Dec  4 11:49:14 2026] newer than remote file .images/characters/Original/Elaina_Harbinger_Social.png [5808920, Dec  6 19:57]
+Local file .\images\characters\Original\Elaina_Harbinger_Web.png [5704126, Dec  4 11:58:04 2026] newer than remote file .images/characters/Original/Elaina_Harbinger_Web.png [5704126, Dec  6 19:57]
+Local file .\images\characters\Original\Ghostwalkers_Harbinger_Social.png [5774732, Dec  4 10:27:48 2026] newer than remote file .images/characters/Original/Ghostwalkers_Harbinger_Social.png [5774732, Dec  6 19:57]
+Local file .\images\characters\Original\Gustav_Harbinger_Social.png [1190640, Dec  4 10:46:58 2026] newer than remote file .images/characters/Original/Gustav_Harbinger_Social.png [1190640, Dec  6 19:57]
+Local file .\images\characters\Original\Gustav_Harbinger_Web.png [5314148, Dec  4 12:43:05 2026] newer than remote file .images/characters/Original/Gustav_Harbinger_Web.png [5314148, Dec  6 19:57]
+Local file .\images\characters\Original\Gustav_Sojourner_Social.png [1841781, Dec  4  9:19:20 2026] newer than remote file .images/characters/Original/Gustav_Sojourner_Social.png [1841781, Dec  6 19:57]
+Local file .\images\characters\Original\Gustav_Sojourner_Web.png [1770333, Nov 18 16:23:15 2026] newer than remote file .images/characters/Original/Gustav_Sojourner_Web.png [1770333, Dec  6 19:57]
+Local file .\images\characters\Original\Jake_Harbinger_Social.png [1676709, Dec  4  9:22:47 2026] newer than remote file .images/characters/Original/Jake_Harbinger_Social.png [1676709, Dec  6 19:57]
+Local file .\images\characters\Original\Jake_Sojourner_Social.mp4 [4445479, Nov 29 20:39:33 2026] newer than remote file .images/characters/Original/Jake_Sojourner_Social.mp4 [4445479, Dec  6 19:57]
+Local file .\images\characters\Original\Jake_Sojourner_Social.png [1759081, Dec  4  9:12:02 2026] newer than remote file .images/characters/Original/Jake_Sojourner_Social.png [1759081, Dec  6 19:57]
+Local file .\images\characters\Original\Juan_Harbinger_Social.png [1540039, Dec  4  9:26:42 2026] newer than remote file .images/characters/Original/Juan_Harbinger_Social.png [1540039, Dec  6 19:58]
+Local file .\images\characters\Original\Khazakhstan_Harbinger_Web.png [1421554, Dec  6 20:41:48 2026] newer than remote file .images/characters/Original/Khazakhstan_Harbinger_Web.png [1421554, Dec  6 20:54]
+Local file .\images\characters\Original\Koda_closeup.png [1530653, Dec  4 10:24:29 2026] newer than remote file .images/characters/Original/Koda_closeup.png [1530653, Dec  6 19:58]
+Local file .\images\characters\Original\Koda_Harbinger_Social.png [1673184, Dec  4  9:30:37 2026] newer than remote file .images/characters/Original/Koda_Harbinger_Social.png [1673184, Dec  6 19:58]
+Local file .\images\characters\Original\Koda_Harbinger_Web.png [6435195, Dec  4 13:14:15 2026] newer than remote file .images/characters/Original/Koda_Harbinger_Web.png [6435195, Dec  6 19:58]
+Local file .\images\characters\Original\Koda_Sojourner_Social.png [1609860, Dec  4  9:13:19 2026] newer than remote file .images/characters/Original/Koda_Sojourner_Social.png [1609860, Dec  6 19:58]
+Local file .\images\characters\Original\Koda_Sojourner_Web.png [6495680, Dec  4 19:39:32 2026] newer than remote file .images/characters/Original/Koda_Sojourner_Web.png [6495680, Dec  6 19:58]
+Local file .\images\characters\Original\Lara_Harbinger_Web.png [7591388, Dec  4 18:33:35 2026] newer than remote file .images/characters/Original/Lara_Harbinger_Web.png [7591388, Dec  6 19:58]
+Local file .\images\characters\Original\Mack_Harbinger_Social.png [1676187, Dec  4  9:25:49 2026] newer than remote file .images/characters/Original/Mack_Harbinger_Social.png [1676187, Dec  6 19:58]
+Local file .\images\characters\Original\Mack_Sojourner_Social.mp4 [3425007, Nov 29 21:11:45 2026] newer than remote file .images/characters/Original/Mack_Sojourner_Social.mp4 [3425007, Dec  6 19:58]
+Local file .\images\characters\Original\Mike_Harbinger_Social.mp4 [2696548, Dec  4  9:06:47 2026] newer than remote file .images/characters/Original/Mike_Harbinger_Social.mp4 [2696548, Dec  6 19:58]
+Local file .\images\characters\Original\Mike_Harbinger_Social.png [7278928, Dec  4  9:03:13 2026] newer than remote file .images/characters/Original/Mike_Harbinger_Social.png [7278928, Dec  6 19:58]
+Local file .\images\characters\Original\Mike_Harbinger_Social_1.png [7341502, Dec  4  9:05:28 2026] newer than remote file .images/characters/Original/Mike_Harbinger_Social_1.png [7341502, Dec  6 19:58]
+Local file .\images\characters\Original\Mike_Harbinger_Social_2.png [7201396, Dec  4  9:04:05 2026] newer than remote file .images/characters/Original/Mike_Harbinger_Social_2.png [7201396, Dec  6 19:58]
+Local file .\images\characters\Original\Mike_Harbinger_Web.png [6353946, Dec  4 12:39:33 2026] newer than remote file .images/characters/Original/Mike_Harbinger_Web.png [6353946, Dec  6 19:58]
+Local file .\images\characters\Original\Mike_Sojourner_Social.png [1820388, Dec  4  9:16:02 2026] newer than remote file .images/characters/Original/Mike_Sojourner_Social.png [1820388, Dec  6 19:58]
+Local file .\images\characters\Original\Mike_Sojourner_Web.png [6825787, Dec  4 18:53:51 2026] newer than remote file .images/characters/Original/Mike_Sojourner_Web.png [6825787, Dec  6 19:58]
+Local file .\images\characters\Original\Nova.png [1489228, Nov 17 17:08:20 2026] newer than remote file .images/characters/Original/Nova.png [1489228, Dec  6 19:58]
+Local file .\images\characters\Original\Nova_Sojourner_Social.mp4 [4011054, Nov 29 17:52:57 2026] newer than remote file .images/characters/Original/Nova_Sojourner_Social.mp4 [4011054, Dec  6 19:58]
+Local file .\images\characters\Original\Nova_Sojourner_Web.png [6069636, Dec  4 20:05:12 2026] newer than remote file .images/characters/Original/Nova_Sojourner_Web.png [6069636, Dec  6 19:58]
+Local file .\images\characters\Original\Odion_Harbinger_Social.png [1637601, Dec  4 11:10:01 2026] newer than remote file .images/characters/Original/Odion_Harbinger_Social.png [1637601, Dec  6 19:58]
+Local file .\images\characters\Original\Odion_Harbinger_Web.png [6891032, Dec  4 14:21:48 2026] newer than remote file .images/characters/Original/Odion_Harbinger_Web.png [6891032, Dec  6 19:58]
+Local file .\images\characters\Original\Ravi_Sojourner_Web.png [6748115, Dec  4 15:18:37 2026] newer than remote file .images/characters/Original/Ravi_Sojourner_Web.png [6748115, Dec  6 19:58]
+Local file .\images\characters\Original\Robert_Harbinger_Web.png [6271802, Dec  4 19:15:08 2026] newer than remote file .images/characters/Original/Robert_Harbinger_Web.png [6271802, Dec  6 19:58]
+Local file .\images\characters\Original\Sojourner Sizzle WEB.mp4 [119421380, Dec  4 13:53:34 2026] newer than remote file .images/characters/Original/Sojourner Sizzle WEB.mp4 [119421380, Dec  6 19:59]
+Local file .\images\characters\Original\Ted_Harbinger_Social.png [1698439, Dec  4  9:31:22 2026] newer than remote file .images/characters/Original/Ted_Harbinger_Social.png [1698439, Dec  6 19:58]
+Local file .\images\characters\Original\Ted_Harbinger_Web.png [1550978, Dec  4  9:20:47 2026] newer than remote file .images/characters/Original/Ted_Harbinger_Web.png [1550978, Dec  6 19:58]
+Local file .\images\characters\Original\Ted_Sojourner_Social.mp4 [3708993, Nov 29 15:28:16 2026] newer than remote file .images/characters/Original/Ted_Sojourner_Social.mp4 [3708993, Dec  6 19:58]
+Local file .\images\characters\Original\TheHub_Sojourner_Web.png [1470118, Dec  4 21:11:03 2026] newer than remote file .images/characters/Original/TheHub_Sojourner_Web.png [1470118, Dec  6 19:58]
+Local file .\images\characters\Original\TymeCorpHQ_Harbinger_Web.png [6670030, Dec  4 20:46:19 2026] newer than remote file .images/characters/Original/TymeCorpHQ_Harbinger_Web.png [6670030, Dec  6 19:58]
+Local file .\images\characters\Original\TymeCorpHQ_Sojourner_Web.png [5315581, Dec  4 21:00:50 2026] newer than remote file .images/characters/Original/TymeCorpHQ_Sojourner_Web.png [5315581, Dec  6 19:58]
+Local file .\media\__next._full.txt [9276, Dec 16 15:58:41 2026] newer than remote file .media/__next._full.txt [9276, Dec 14 18:37]
+Local file .\media\__next._tree.txt [212, Dec 16 15:58:41 2026] newer than remote file .media/__next._tree.txt [212, Dec 14 18:37]
+Local file .\media\index.html [16417, Dec 16 15:58:41 2026] newer than remote file .media/index.html [16159, Dec 14 18:37]
+Local file .\media\index.txt [9276, Dec 16 15:58:41 2026] newer than remote file .media/index.txt [9276, Dec 14 18:37]
+Local file .\media\__next.media\__PAGE__.txt [8543, Dec 16 15:58:41 2026] newer than remote file .media/__next.media/__PAGE__.txt [8543, Dec 14 18:37]
+Local file .\news\__next._full.txt [12117, Dec 16 15:58:41 2026] newer than remote file .news/__next._full.txt [12117, Dec 14 18:37]
+Local file .\news\__next._tree.txt [211, Dec 16 15:58:41 2026] newer than remote file .news/__next._tree.txt [211, Dec 14 18:37]
+Local file .\news\index.html [21967, Dec 16 15:58:41 2026] newer than remote file .news/index.html [21623, Dec 14 18:37]
+Local file .\news\index.txt [12117, Dec 16 15:58:41 2026] newer than remote file .news/index.txt [12117, Dec 14 18:37]
+Local file .\news\__next.news\__PAGE__.txt [11395, Dec 16 15:58:41 2026] newer than remote file .news/__next.news/__PAGE__.txt [11395, Dec 14 18:37]
+Local file .\universe\__next._full.txt [13219, Dec 16 15:58:41 2026] newer than remote file .universe/__next._full.txt [13219, Dec 14 18:37]
+Local file .\universe\__next._tree.txt [215, Dec 16 15:58:41 2026] newer than remote file .universe/__next._tree.txt [215, Dec 14 18:37]
+Local file .\universe\index.html [22581, Dec 16 15:58:41 2026] newer than remote file .universe/index.html [22280, Dec 14 18:37]
+Local file .\universe\index.txt [13219, Dec 16 15:58:41 2026] newer than remote file .universe/index.txt [13219, Dec 14 18:37]
+Local file .\universe\__next.universe\__PAGE__.txt [12472, Dec 16 15:58:41 2026] newer than remote file .universe/__next.universe/__PAGE__.txt [12472, Dec 14 18:37]
+
+[2026-12-16 15:59:10] Dry-run preview completed successfully
+[2026-12-16 15:59:10] Dry-run preview completed successfully
+[2026-12-16 15:59:10] Deployment preview completed - no actual changes made
+[2026-12-16 15:59:10] Deployment completed successfully
+[2026-12-16 16:03:52] === Warner & Woods Website Deployment ===
+[2026-12-16 16:03:52] === Starting automated deployment process ===
+[2026-12-16 16:03:52] Setting working directory to current directory
+[2026-12-16 16:03:52] Executing build command: npm run build
+[2026-12-16 16:03:55] Build completed successfully
+[2026-12-16 16:03:55] Build output validation passed
+[2026-12-16 16:03:55] Verifying WinSCP session 'Porkbun' and remote destination
+[2026-12-16 16:03:55] Connecting to FTP server using saved session 'Porkbun'
+[2026-12-16 16:03:58] FTP connection verification output: In scripting you should not rely on saved sites, use this command instead:
+open ftp://warnerandwoods.com:***@pixie-ss1-ftp.porkbun.com/ -rawsettings Utf=1 ProxyPort=0
+Connecting to pixie-ss1-ftp.porkbun.com ...
+Connected
+Starting the session...
+Session started.
+Active session: [1] Porkbun
+/
+D---------   0                           0              ..
+Drwxr-xr-x   0 8159     8160            24 Dec  4 21:38 404
+-rw-r--r--   0 8159     8160         11859 Dec 14 18:36 404.html
+-rw-r--r--   0 8159     8160         18224 Dec 14 18:36 __next.__PAGE__.txt
+-rw-r--r--   0 8159     8160         18761 Dec 14 18:36 __next._full.txt
+-rw-r--r--   0 8159     8160           164 Dec 14 18:36 __next._tree.txt
+Drwxr-xr-x   0 8159     8160           165 Dec 14 18:36 _next
+Drwxr-xr-x   0 8159     8160           114 Dec  4 21:38 _not-found
+-rw-r--r--   0 8159     8160            19 Dec 14 18:36 _redirects
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:38 about
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:39 books
+Drwxr-xr-x   0 8159     8160           172 Dec  4 21:39 characters
+Drwxr-xr-x   0 8159     8160           111 Dec  4 21:39 contact
+-rw-r--r--   0 8159     8160           391 Dec  4 21:38 file.svg
+-rw-r--r--   0 8159     8160          1035 Dec  4 21:38 globe.svg
+Drwxr-xr-x   0 8159     8160            56 Dec  4 21:39 images
+-rw-r--r--   0 8159     8160         35175 Dec 14 18:36 index.html
+-rw-r--r--   0 8159     8160         18761 Dec 15 11:15 index.txt
+Drwxr-xr-x   0 8159     8160           109 Dec  4 21:41 media
+Drwxr-xr-x   0 8159     8160           108 Dec  4 21:41 news
+-rw-r--r--   0 8159     8160          1375 Dec  4 21:38 next.svg
+-rw-r--r--   0 8159     8160            72 Dec 15 11:15 robots.txt
+-rw-r--r--   0 8159     8160           687 Dec 15 11:15 sitemap.xml
+Drwxr-xr-x   0 8159     8160           112 Dec  4 21:41 universe
+-rw-r--r--   0 8159     8160           128 Dec  4 21:38 vercel.svg
+-rw-r--r--   0 8159     8160           385 Dec  4 21:38 window.svg
+
+[2026-12-16 16:03:58] Saved session 'Porkbun' verified successfully with correct destination
+[2026-12-16 16:03:58] Performing FTP synchronization using saved session 'Porkbun'
+[2026-12-16 16:03:58] Executing synchronization command with -delete and -mirror flags
+[2026-12-16 16:10:30] FTP synchronization output: In scripting you should not rely on saved sites, use this command instead:
+open ftp://warnerandwoods.com:***@pixie-ss1-ftp.porkbun.com/ -rawsettings Utf=1 ProxyPort=0
+Connecting to pixie-ss1-ftp.porkbun.com ...
+Connected
+Starting the session...
+Session started.
+Active session: [1] Porkbun
+Comparing...
+Local 'H:\Development\warnerandwoods\out\universe\__next.universe' => Remote '/universe/__next.universe'
+Synchronizing...
+Local 'H:\Development\warnerandwoods\out' => Remote '/'
+H:\Development\warnerandwoods\out\__next.__PAGE__.txt |          17 KB |    4.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\__next._full.txt |          18 KB |   16.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\__next._tree.txt |          164 B |   10.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_redirects |           19 B |    7.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\404.html |          11 KB |    9.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\file.svg |          391 B |    7.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\globe.svg |           1 KB |    6.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\index.html |          34 KB |   11.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\index.txt |          18 KB |   13.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\next.svg |           1 KB |   12.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\robots.txt |           72 B |   11.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\sitemap.xml |          687 B |   10.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\vercel.svg |          128 B |    9.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\window.svg |          385 B |    8.8 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\_next' => Remote '/_next'
+'/_next/0mWQHczei2Idgp4pC_Wfl' deleted
+'/_next/5hg5VHZTFTc-KdKh8J_r1' deleted
+'/_next/blT7OhJsnpQoB133hinMG' deleted
+'/_next/jQsXfGmFkWhOfuWZbcAnU' deleted
+'/_next/rkFJvvobBMQiyFxNFeMGh' deleted
+H:\Development\warnerandwoods\out\_next\S1Yb5Vqm3CC98uMQUH3-L |            0 B |    0.0 KB/s | binary |   0%
+Local 'H:\Development\warnerandwoods\out\_next\static' => Remote '/_next/static'
+'/_next/static/0mWQHczei2Idgp4pC_Wfl' deleted
+'/_next/static/5hg5VHZTFTc-KdKh8J_r1' deleted
+'/_next/static/blT7OhJsnpQoB133hinMG' deleted
+'/_next/static/jQsXfGmFkWhOfuWZbcAnU' deleted
+'/_next/static/rkFJvvobBMQiyFxNFeMGh' deleted
+H:\Development\warnerandwoods\out\_next\static\S1Yb5Vqm3CC98uMQUH3-L |            0 B |    0.0 KB/s | binary |   0%
+H:\Development\warnerandwoods\out\_next\static\S1Yb5Vqm3CC98uMQUH3-L\_buildManifest.js |          219 B |    0.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\S1Yb5Vqm3CC98uMQUH3-L\_clientMiddlewareManifest.js |           96 B |    0.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\S1Yb5Vqm3CC98uMQUH3-L\_ssgManifest.js |           80 B |    0.1 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\_next\static\chunks' => Remote '/_next/static/chunks'
+H:\Development\warnerandwoods\out\_next\static\chunks\08mika-44sn50.js |          21 KB |    8.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\chunks\0cz1d0mv5g_q7.js |         109 KB |   34.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\chunks\0li7vzj18bfpo.js |          33 KB |   35.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\chunks\0uk63h0tuavo5.js |           6 KB |   31.9 KB/s | binary | 100%
+'/_next/static/chunks/2o-vineoupzai.css' deleted
+H:\Development\warnerandwoods\out\_next\static\chunks\2tlvxmqpgm4rf.js |           9 KB |    0.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\chunks\2u35i-qmgyqu2.js |          14 KB |   16.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\chunks\2w-xw4i0031o3.css |          36 KB |   28.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\chunks\3hcg696yt7n09.js |         161 KB |   74.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\chunks\3lbm-r_1xmrrq.js |         222 KB |  106.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\chunks\3qfy96eoyh-ek.js |          13 KB |   92.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\chunks\turbopack-2u1d16houkiyo.js |           9 KB |   81.9 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\_next\static\media' => Remote '/_next/static/media'
+H:\Development\warnerandwoods\out\_next\static\media\Ancile.30d3ch4_99ghd.png |        1527 KB |  260.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\media\Debra_Harbinger_Web.2395d8rlw184h.webp |          54 KB |  239.1 KB/s | binary | 100%
+'/_next/static/media/Debra_Harbinger_Web.2bomm3tpsu8am.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\Debra_Sojourner_Web.2geygffgyiyef.webp |          59 KB |   83.8 KB/s | binary | 100%
+'/_next/static/media/Debra_Sojourner_Web.2itupzg9ym_5r.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\Dejarius_Sojourner_Web.2vak080-q02h7.webp |         110 KB |  151.2 KB/s | binary | 100%
+'/_next/static/media/Dejarius_Sojourner_Web.3s-36rqdzz74b.png' deleted
+'/_next/static/media/Elaina_Harbinger_Web.150qqajw-h_gj.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\Elaina_Harbinger_Web.2ynu0rx222qci.webp |          63 KB |   92.0 KB/s | binary | 100%
+'/_next/static/media/Gustav_Harbinger_Web.06ha1rzgsl7g-.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\Gustav_Harbinger_Web.1k3v4uigxqx37.webp |          50 KB |   66.2 KB/s | binary | 100%
+'/_next/static/media/Gustav_Sojourner_Web.0g22yvb6tbckw.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\Gustav_Sojourner_Web.2ybh-xhgccdo8.webp |         137 KB |  194.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\media\harbinger-cover.0e83rjz2e_jny.jpg |         432 KB |  305.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\media\Khazakhstan_Harbinger_Web.1e0o5xqtoyha4.webp |          14 KB |  223.0 KB/s | binary | 100%
+'/_next/static/media/Koda_Harbinger_Web.1inh_8tiesgwb.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\Koda_Harbinger_Web.3xd67w0ea7xtn.webp |          93 KB |  151.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\media\Koda_Sojourner_Web.0fbx2z41a1r32.webp |         103 KB |  116.2 KB/s | binary | 100%
+'/_next/static/media/Koda_Sojourner_Web.139v464ajahhi.png' deleted
+'/_next/static/media/Lara_Harbinger_Web.1bq8wifyellgt.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\Lara_Harbinger_Web.1ql0nbk1x14mo.webp |         161 KB |  216.5 KB/s | binary | 100%
+'/_next/static/media/Mike_Harbinger_Web.04y1ym6c581w8.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\Mike_Harbinger_Web.2q85si35_zfsv.webp |          92 KB |  148.1 KB/s | binary | 100%
+'/_next/static/media/Mike_Sojourner_Web.1er-u5-z-88s6.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\Mike_Sojourner_Web.3ab_ermg-k21p.webp |         118 KB |  172.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\media\Nova_Sojourner_Web.42o6km7154sn-.webp |          61 KB |   97.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\media\Odion_Harbinger_Web.38ieqb0y4leo_.webp |          49 KB |   81.0 KB/s | binary | 100%
+'/_next/static/media/Odion_Harbinger_Web.3ey1o79ac6bi9.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\Ravi_Sojourner_Web.0u83v2w8j9xsj.webp |          65 KB |   93.3 KB/s | binary | 100%
+'/_next/static/media/Ravi_Sojourner_Web.2p5_5qqc9g0vw.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\Robert_Harbinger_Web.0wkula00awzj0.webp |          81 KB |  124.1 KB/s | binary | 100%
+'/_next/static/media/Robert_Harbinger_Web.3lt-uuetymv-h.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\sojourner-cover.39pa9gr4yw92p.jpg |         414 KB |  531.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_next\static\media\TheHub_Sojourner_Web.0kq8xxomvvnar.webp |          81 KB |  292.7 KB/s | binary | 100%
+'/_next/static/media/TheHub_Sojourner_Web.0n68jiy-awdvs.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\TymeCorpHQ_Harbinger_Web.0h9qbwdd05wv1.webp |         153 KB |  219.2 KB/s | binary | 100%
+'/_next/static/media/TymeCorpHQ_Harbinger_Web.0y_plr0n8klse.png' deleted
+H:\Development\warnerandwoods\out\_next\static\media\TymeCorpHQ_Sojourner_Web.15lm874du_a-y.webp |         142 KB |  202.5 KB/s | binary | 100%
+'/_next/static/media/TymeCorpHQ_Sojourner_Web.3glvxt4lc8vpw.png' deleted
+Local 'H:\Development\warnerandwoods\out\_not-found' => Remote '/_not-found'
+H:\Development\warnerandwoods\out\_not-found\__next._full.txt |           6 KB |    0.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_not-found\__next._tree.txt |          218 B |    0.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_not-found\index.html |          11 KB |    8.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\_not-found\index.txt |           6 KB |    8.5 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\_not-found\__next._not-found' => Remote '/_not-found/__next._not-found'
+H:\Development\warnerandwoods\out\_not-found\__next._not-found\__PAGE__.txt |           6 KB |    7.9 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\404' => Remote '/404'
+H:\Development\warnerandwoods\out\404\index.html |          11 KB |    8.9 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\about' => Remote '/about'
+H:\Development\warnerandwoods\out\about\__next._full.txt |           8 KB |    9.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\about\__next._tree.txt |          212 B |    7.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\about\index.html |          15 KB |    9.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\about\index.txt |           8 KB |    9.4 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\about\__next.about' => Remote '/about/__next.about'
+H:\Development\warnerandwoods\out\about\__next.about\__PAGE__.txt |           7 KB |    9.3 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\books' => Remote '/books'
+H:\Development\warnerandwoods\out\books\__next._full.txt |          11 KB |    9.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\books\__next._tree.txt |          212 B |    8.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\books\index.html |          20 KB |   10.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\books\index.txt |          11 KB |   10.5 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\books\__next.books' => Remote '/books/__next.books'
+H:\Development\warnerandwoods\out\books\__next.books\__PAGE__.txt |          10 KB |   10.4 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\characters' => Remote '/characters'
+H:\Development\warnerandwoods\out\characters\__next._full.txt |          14 KB |   10.7 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\characters\__next._tree.txt |          217 B |   10.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\characters\index.html |          24 KB |   11.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\characters\index.txt |          14 KB |   11.9 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\characters\__next.characters' => Remote '/characters/__next.characters'
+H:\Development\warnerandwoods\out\characters\__next.characters\__PAGE__.txt |          13 KB |   12.5 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\characters\harbinger-in-the-night' => Remote '/characters/harbinger-in-the-night'
+H:\Development\warnerandwoods\out\characters\harbinger-in-the-night\__next._full.txt |          29 KB |   13.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\characters\harbinger-in-the-night\__next._tree.txt |          282 B |   13.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\characters\harbinger-in-the-night\index.html |          52 KB |   16.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\characters\harbinger-in-the-night\index.txt |          29 KB |   18.2 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\characters\harbinger-in-the-night\__next.characters\harbinger-in-the-night' => Remote '/characters/harbinger-in-the-night/__next.characters/harbinger-in-the-night'
+H:\Development\warnerandwoods\out\characters\harbinger-in-the-night\__next.characters\harbinger-in-the-night\__PAGE__.txt |          28 KB |   19.6 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\characters\sojourner-in-the-sky' => Remote '/characters/sojourner-in-the-sky'
+H:\Development\warnerandwoods\out\characters\sojourner-in-the-sky\__next._full.txt |          27 KB |   19.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\characters\sojourner-in-the-sky\__next._tree.txt |          280 B |   19.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\characters\sojourner-in-the-sky\index.html |          49 KB |   23.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\characters\sojourner-in-the-sky\index.txt |          27 KB |   24.5 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\characters\sojourner-in-the-sky\__next.characters\sojourner-in-the-sky' => Remote '/characters/sojourner-in-the-sky/__next.characters/sojourner-in-the-sky'
+H:\Development\warnerandwoods\out\characters\sojourner-in-the-sky\__next.characters\sojourner-in-the-sky\__PAGE__.txt |          26 KB |   24.9 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\contact' => Remote '/contact'
+H:\Development\warnerandwoods\out\contact\__next._full.txt |           7 KB |   24.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\contact\__next._tree.txt |          214 B |   23.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\contact\index.html |          14 KB |   22.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\contact\index.txt |           7 KB |   21.7 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\contact\__next.contact' => Remote '/contact/__next.contact'
+H:\Development\warnerandwoods\out\contact\__next.contact\__PAGE__.txt |           6 KB |   21.5 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\images\backgrounds' => Remote '/images/backgrounds'
+H:\Development\warnerandwoods\out\images\backgrounds\Ancile.png |        1527 KB |  134.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\backgrounds\Chindi.png |        1443 KB |  265.7 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\images\books' => Remote '/images/books'
+H:\Development\warnerandwoods\out\images\books\harbinger-cover.jpg |         432 KB |  293.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\books\sojourner-cover.jpg |         414 KB |  316.2 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\images\characters' => Remote '/images/characters'
+H:\Development\warnerandwoods\out\images\characters\Ace_Harbinger_Social.webp |         109 KB |  326.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Ace_Sojourner_Social.mp4 |        3200 KB |  625.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Ace_Sojourner_Social.webp |         102 KB |  660.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Debra_Harbinger_Web.webp |          54 KB |  632.4 KB/s | binary | 100%
+'/images/characters/Debra_Sojourner_Social.mp4' deleted
+H:\Development\warnerandwoods\out\images\characters\Debra_Sojourner_Social.webp |         131 KB |  184.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Debra_Sojourner_Web.webp |          59 KB |  113.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Dejarius_Sojourner_Web.webp |         110 KB |  110.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Elaina_Harbinger_Social.webp |          85 KB |  105.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Elaina_Harbinger_Web.webp |          63 KB |   95.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Ghostwalkers_Harbinger_Social.webp |          87 KB |   95.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Gustav_Harbinger_Social.webp |          49 KB |   89.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Gustav_Harbinger_Web.webp |          50 KB |   84.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Gustav_Sojourner_Social.mp4 |        3755 KB |  430.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Gustav_Sojourner_Social.webp |         146 KB |  400.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Gustav_Sojourner_Web.mp4 |        8966 KB | 1222.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Gustav_Sojourner_Web.webp |         137 KB | 1274.7 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Jake_Harbinger_Social.webp |         137 KB | 1305.4 KB/s | binary | 100%
+'/images/characters/Jake_Sojourner_Social.mp4' deleted
+H:\Development\warnerandwoods\out\images\characters\Jake_Sojourner_Social.webp |         124 KB |  178.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Juan_Harbinger_Social.webp |          98 KB |  133.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Juan_Sojourner_Social.mp4 |        2859 KB |  876.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Khazakhstan_Harbinger_Web.webp |          14 KB |  732.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Koda_closeup.webp |          73 KB |  611.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Koda_Harbinger_Social.webp |         136 KB |  523.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Koda_Harbinger_Web.webp |          93 KB |  468.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Koda_Sojourner_Social.webp |         132 KB |  427.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Koda_Sojourner_Social_1.mp4 |        3338 KB |  661.7 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Koda_Sojourner_Social_2.mp4 |        4031 KB |  988.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Koda_Sojourner_Web.webp |         103 KB |  778.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Lara_Harbinger_Web.webp |         161 KB |  764.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Mack_Harbinger_Social.webp |         123 KB |  798.1 KB/s | binary | 100%
+'/images/characters/Mack_Sojourner_Social.mp4' deleted
+'/images/characters/Mike_Harbinger_Social.mp4' deleted
+H:\Development\warnerandwoods\out\images\characters\Mike_Harbinger_Social.webp |         133 KB |  188.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Mike_Harbinger_Social_1.webp |         128 KB |  145.7 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Mike_Harbinger_Social_2.webp |         136 KB |  140.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Mike_Harbinger_Web.webp |          92 KB |  129.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Mike_Sojourner_Social.webp |         147 KB |  133.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Mike_Sojourner_Web.webp |         118 KB |  129.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Nova.mp4 |        2867 KB |  465.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Nova.webp |          93 KB |  420.2 KB/s | binary | 100%
+'/images/characters/Nova_Sojourner_Social.mp4' deleted
+H:\Development\warnerandwoods\out\images\characters\Nova_Sojourner_Web.webp |          61 KB |   87.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Odion_Harbinger_Social.webp |          77 KB |   84.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Odion_Harbinger_Web.webp |          49 KB |   72.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Ravi_Sojourner_Web.webp |          65 KB |   71.7 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Robert_Harbinger_Web.webp |          81 KB |   75.4 KB/s | binary | 100%
+'/images/characters/Sojourner Sizzle WEB.mp4' deleted
+H:\Development\warnerandwoods\out\images\characters\Sojourner Sizzle.mp4 |      117266 KB | 2958.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Ted_Harbinger_Social.webp |         113 KB | 2502.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Ted_Harbinger_Web.webp |         115 KB | 2123.5 KB/s | binary | 100%
+'/images/characters/Ted_Sojourner_Social.mp4' deleted
+H:\Development\warnerandwoods\out\images\characters\TheHub_Sojourner_Web.webp |          81 KB |  127.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\TymeCorp_Commercial.mp4 |      116536 KB | 3991.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\TymeCorpHQ_Harbinger_Web.webp |         153 KB | 3593.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\TymeCorpHQ_Sojourner_Web.webp |         142 KB | 3205.2 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\images\characters\Original' => Remote '/images/characters/Original'
+H:\Development\warnerandwoods\out\images\characters\Original\Ace_Harbinger_Social.png |        6662 KB | 2632.7 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Ace_Sojourner_Social.png |        1636 KB | 2199.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Debra_Harbinger_Web.png |        1258 KB | 1468.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Debra_Sojourner_Social.mp4 |        3161 KB | 1287.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Debra_Sojourner_Social.png |        1648 KB | 1348.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Debra_Sojourner_Web.png |        6026 KB | 1375.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Dejarius_Sojourner_Web.png |        7060 KB | 1822.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Elaina_Harbinger_Social.png |        5672 KB | 2079.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Elaina_Harbinger_Web.png |        5570 KB | 2372.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Ghostwalkers_Harbinger_Social.png |        5639 KB | 2263.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Gustav_Harbinger_Social.png |        1162 KB | 2041.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Gustav_Harbinger_Web.png |        5189 KB | 2101.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Gustav_Sojourner_Social.png |        1798 KB | 1904.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Gustav_Sojourner_Web.png |        1728 KB | 1565.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Jake_Harbinger_Social.png |        1637 KB | 1447.7 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Jake_Sojourner_Social.mp4 |        4341 KB | 1471.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Jake_Sojourner_Social.png |        1717 KB | 1455.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Juan_Harbinger_Social.png |        1503 KB | 1204.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Khazakhstan_Harbinger_Web.png |        1388 KB | 1140.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Koda_closeup.png |        1494 KB | 1173.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Koda_Harbinger_Social.png |        1633 KB | 1128.7 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Koda_Harbinger_Web.png |        6284 KB | 1321.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Koda_Sojourner_Social.png |        1572 KB | 1314.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Koda_Sojourner_Web.png |        6343 KB | 1735.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Lara_Harbinger_Web.png |        7413 KB | 2091.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Mack_Harbinger_Social.png |        1636 KB | 2040.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Mack_Sojourner_Social.mp4 |        3344 KB | 1924.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Mike_Harbinger_Social.mp4 |        2633 KB | 1938.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Mike_Harbinger_Social.png |        7108 KB | 1683.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Mike_Harbinger_Social_1.png |        7169 KB | 1923.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Mike_Harbinger_Social_2.png |        7032 KB | 2250.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Mike_Harbinger_Web.png |        6205 KB | 2416.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Mike_Sojourner_Social.png |        1777 KB | 2174.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Mike_Sojourner_Web.png |        6665 KB | 2212.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Nova.png |        1454 KB | 2091.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Nova_Sojourner_Social.mp4 |        3917 KB | 1947.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Nova_Sojourner_Web.png |        5927 KB | 1856.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Odion_Harbinger_Social.png |        1599 KB | 1909.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Odion_Harbinger_Web.png |        6729 KB | 1848.6 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Ravi_Sojourner_Web.png |        6589 KB | 2081.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Robert_Harbinger_Web.png |        6124 KB | 2149.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Sojourner Sizzle WEB.mp4 |      116622 KB | 3735.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Ted_Harbinger_Social.png |        1658 KB | 3068.1 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Ted_Harbinger_Web.png |        1514 KB | 2615.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\Ted_Sojourner_Social.mp4 |        3622 KB | 2154.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\TheHub_Sojourner_Web.png |        1435 KB | 1538.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\TymeCorpHQ_Harbinger_Web.png |        6513 KB | 1350.0 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\images\characters\Original\TymeCorpHQ_Sojourner_Web.png |        5190 KB | 1802.1 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\media' => Remote '/media'
+H:\Development\warnerandwoods\out\media\__next._full.txt |           9 KB | 1652.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\media\__next._tree.txt |          212 B | 1624.9 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\media\index.html |          16 KB | 1499.2 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\media\index.txt |           9 KB | 1364.6 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\media\__next.media' => Remote '/media/__next.media'
+H:\Development\warnerandwoods\out\media\__next.media\__PAGE__.txt |           8 KB | 1258.8 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\news' => Remote '/news'
+H:\Development\warnerandwoods\out\news\__next._full.txt |          11 KB | 1141.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\news\__next._tree.txt |          211 B | 1075.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\news\index.html |          21 KB |  986.8 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\news\index.txt |          11 KB |  953.9 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\news\__next.news' => Remote '/news/__next.news'
+H:\Development\warnerandwoods\out\news\__next.news\__PAGE__.txt |          11 KB |  883.5 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\universe' => Remote '/universe'
+H:\Development\warnerandwoods\out\universe\__next._full.txt |          12 KB |  583.3 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\universe\__next._tree.txt |          215 B |  551.5 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\universe\index.html |          22 KB |  410.4 KB/s | binary | 100%
+H:\Development\warnerandwoods\out\universe\index.txt |          12 KB |  292.8 KB/s | binary | 100%
+Local 'H:\Development\warnerandwoods\out\universe\__next.universe' => Remote '/universe/__next.universe'
+H:\Development\warnerandwoods\out\universe\__next.universe\__PAGE__.txt |          12 KB |  274.2 KB/s | binary | 100%
+
+[2026-12-16 16:10:30] Files deleted successfully
+[2026-12-16 16:10:30] FTP synchronization completed successfully
+[2026-12-16 16:10:30] Deployment completed successfully
+[2026-12-16 16:10:30] Deployment completed successfully

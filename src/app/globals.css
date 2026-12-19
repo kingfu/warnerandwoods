@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  background-color: #000;
+  color: #fff;
+}
+
+.prose-invert a {
+  color: #06b6d4;
+}
+
+.prose-invert a:hover {
+  color: #0e8db5;
+}
